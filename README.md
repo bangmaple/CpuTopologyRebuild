@@ -1,4 +1,7 @@
 # CpuTopologyRebuild
+
+> **HP ProBook 4 G1i (Arrow Lake) branch: A2 2.2.1.** What this fork changes and why: [HP-PROBOOK.md](HP-PROBOOK.md).
+
 An Lilu plugin that optimizes Intel heterogeneous core configuration.
 
 Currently these generations are supported.
