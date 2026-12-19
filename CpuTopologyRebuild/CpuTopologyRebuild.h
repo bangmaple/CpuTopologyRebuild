@@ -9,7 +9,7 @@ struct machine_info {
     uint32_t  physical_cpu;     /* number of physical CPUs now available */
     integer_t physical_cpu_max; /* max number of physical CPUs possible */
     uint32_t  logical_cpu;      /* number of logical cpu now available */
-    integer_t logical_cpu_max;  /* max number of physical CPUs possible */
+    integer_t logical_cpu_max;  /* max number of logical CPUs possible */
 };
 
 extern struct machine_info machine_info;
@@ -17,5 +17,6 @@ extern struct machine_info machine_info;
 class CpuTopologyRebuild : public IOService {
     OSDeclareDefaultStructors(CpuTopologyRebuild)
 public:
-    virtual IOService* probe(IOService* provider, SInt32* score) override;
+    virtual IOService *probe(IOService *provider, SInt32 *score) override;
+    virtual bool start(IOService *provider) override;
 };
